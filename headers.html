@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Documentação da API</h1>
+
+    <h2>Autenticação</h2>
+    <p>Use seu token JWT para autenticar as requisições.</p>
+
+    <h3>Endpoints</h3>
+    <!-- h4 subseção de um tópico grande -->
+    <h4>Usuários</h4>
+    <p>Endpoints relacionados aos usuários do sistema.</p>
+
+    <h5>GET /users</h5>
+    <p>Retorna a lista de usuários.</p>
+
+    <h6>Parâmetros de consulta</h6>
+    <ul>
+        <li>page: número da página</li>
+        <li>limit: quantidade por página</li>
+    </ul>
+
+    <h5>POST /users</h5>
+    <p>Cria um novo usuário.</p>
+
+    <h6>Body da requisição</h6>
+    <pre>
+    {
+    "name": "João",
+    "email": "joao@email.com"
+    }
+    </pre>
+</body>
+</html>

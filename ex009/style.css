@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#container {
+    width: 200px;
+    height: 200px;
+    background-color: orangered;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.item {
+    background-color: lightskyblue;
+    padding: 5px;
+    border: 1px solif black;
+    margin: 10px;
+}

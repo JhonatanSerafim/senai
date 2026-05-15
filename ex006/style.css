@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+hr {
+    background-color: blueviolet;   
+}
+
+div {
+    background-color: blueviolet;
+    width: 200px;
+    height: 200px;
+    border: 1px solid gray;
+    margin: 16px;
+    border-radius: 8px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    font-size: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div:hover {
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+.first:hover {
+    background: red;
+}
+
+.second:hover {
+    background: green;
+}
+
+.third:hover {
+    background: blue   ;
+}
